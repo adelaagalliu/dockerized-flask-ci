@@ -1,0 +1,18 @@
+# Flask Docker CI
+
+A simple Flask application containerized with Docker and integrated with GitHub Actions for continuous integration.
+
+## Tech Stack
+- Python
+- Flask
+- Docker
+- GitHub Actions (CI)
+
+## Features
+- Minimal Flask web application
+- Docker containerization
+- Automated CI workflow using GitHub Actions
+
+## Purpose
+This project was built to practice containerization and CI automation, exploring how applications can be packaged and tested through a CI pipeline.
+
